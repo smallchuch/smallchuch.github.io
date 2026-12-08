@@ -985,6 +985,12 @@ display: block;
 margin-left: auto;
 margin-right: 0; }
 </style>
+<style id="chart-fit-fix">
+/* Keep slide charts inside their cell: cap each chart at the cell's height as
+   well as 360px, so a chart on a text-heavy slide shrinks instead of being clipped. */
+.reveal .cell { container-type: size; }
+.reveal .cell img { max-height: min(360px, 100cqh); }
+</style>
 </head>
 <body class="quarto-light">
   <div class="reveal">
