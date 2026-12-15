@@ -18,6 +18,9 @@ projects/
     eda.html, pd.html, ...         # stage presentations (self-contained renders)
   vintage-analysis/
     index.html                     # Mortgage Vintage Analysis page
+    findings.html                  # findings presentation (self-contained render)
+  scenario-analysis/
+    index.html                     # SA Mortgage Scenario Analysis page (scaffold, not linked yet)
 ```
 
 Source code and notebooks live in separate GitHub repositories. The project pages link out to them.

@@ -12,9 +12,22 @@ projects/
     index.html
     eda.html
     pd.html
-  vintage-analysis/      # single-page project
+  vintage-analysis/      # single-deck project: one page, one presentation
+    index.html
+    findings.html
+  scenario-analysis/     # scaffold: page ready, not linked from the site yet
     index.html
 ```
+
+## Finishing the scenario analysis project
+
+The page at `projects/scenario-analysis/index.html` is ready for content but not linked
+anywhere yet. When the project is done:
+
+1. Render the deck self-contained and copy it into `projects/scenario-analysis/` (for example `findings.html`).
+2. In the page, uncomment the `DECK` section and point the iframe at the file.
+3. Uncomment the `WRITE-UP` section and fill it in.
+4. Uncomment the scenario analysis panel in `projects.html` and the row in `index.html`, and fill in the key points.
 
 ## Conventions
 

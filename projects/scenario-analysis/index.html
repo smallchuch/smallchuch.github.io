@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#7A5C9E" />
+  <title>SA Mortgage Scenario Analysis · Evan Reynolds</title>
+  <meta name="description" content="A bank-style stress test on a synthetic book of 50,000 South Australian home loans, showing how rate rises, house price falls and unemployment flow through to default, loss and capital." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../styles.css" />
+</head>
+<body>
+  <!-- NAV -->
+  <header class="nav">
+    <div class="nav-inner">
+      <a href="../../index.html" class="brand">Evan Reynolds <span class="brand-sub">Credit · Analytics</span></a>
+      <nav class="nav-links">
+        <a href="../../index.html">Home</a>
+        <a href="../../projects.html" class="active">Projects</a>
+        <a href="../../cv.pdf">CV</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =====================================================================
+       SA Mortgage Scenario Analysis: page scaffold, ready for content.
+       Not linked from projects.html or index.html yet: the panel and row are
+       there as HTML comments. When the project is finished:
+         1. Render the deck self-contained into this folder, e.g. findings.html
+            (quarto render <deck>.qmd --to revealjs --embed-resources).
+         2. Uncomment the DECK section below and point it at the file.
+         3. Fill in the WRITE-UP section (results, data, limitations).
+         4. Uncomment the panel in projects.html and the row in index.html.
+       ===================================================================== -->
+
+  <!-- PROJECT HEADER -->
+  <section class="proj-header">
+    <div class="wrap">
+      <p class="crumb"><a href="../../projects.html">← Projects</a> / SA Mortgage Scenario Analysis</p>
+      <span class="tag tag-quarto">Stress testing · Python</span>
+      <h1>SA Mortgage Scenario Analysis</h1>
+      <p class="proj-desc">
+        A bank-style stress test on a synthetic book of 50,000 South Australian home loans, showing
+        how rate rises, house price falls and unemployment flow through to default, loss and capital.
+      </p>
+      <div class="proj-actions">
+        <a class="btn btn-primary" href="https://github.com/smallchuch/synthetic-sa-mortage-scenario-analysis" target="_blank" rel="noopener">Repository ↗</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- DECK (uncomment once the presentation is in this folder)
+  <section class="section" style="padding-top:1rem;">
+    <div class="wrap-wide">
+      <div class="embed-frame">
+        <iframe src="findings.html" title="SA Mortgage Scenario Analysis findings" loading="lazy" allowfullscreen></iframe>
+      </div>
+      <p class="embed-note">
+        Arrow keys move between slides. Press <strong>F</strong> for fullscreen.
+      </p>
+    </div>
+  </section>
+  -->
+
+  <!-- WRITE-UP (add results, data and limitations here once the project is finished)
+  <section class="section" style="padding-top:1rem;">
+    <div class="wrap">
+      <div class="prose">
+        <h2>The question</h2>
+        <p></p>
+
+        <h2>Key results</h2>
+        <ul>
+          <li></li>
+        </ul>
+
+        <h2>Data</h2>
+        <p>A fully synthetic loan book. No real borrowers or lending data are used.</p>
+
+        <h2>Limitations</h2>
+        <ul>
+          <li></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  -->
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>
+        <div class="foot-brand">Evan Reynolds</div>
+        <p class="foot-blurb">Mortgage and personal lending professional building applied credit-risk and portfolio analytics projects. Open to opportunities in credit risk and analytics.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <a href="../../index.html">Home</a>
+        <a href="../../projects.html">Projects</a>
+        <a href="../../cv.pdf">CV</a>
+      </div>
+      <div>
+        <h4>Elsewhere</h4>
+        <a href="https://github.com/smallchuch" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/evan-reynolds-007b83183/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a href="mailto:evanrlreynolds@proton.me">Email</a>
+      </div>
+    </div>
+    <div class="footer-bottom">© <span id="year"></span> Evan Reynolds · Hand-built with HTML &amp; CSS · GitHub Pages</div>
+  </footer>
+
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>
