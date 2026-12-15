@@ -37,6 +37,26 @@
     </div>
   </section>
 
+  <!-- FINDINGS DECK: self-contained Quarto render (findings.html in this folder).
+       To update it, re-render the deck in the vintage analysis repo
+       (uv run quarto render presentation) and copy presentation/findings.html here. -->
+  <section class="section" style="padding-top:1rem;">
+    <div class="wrap-wide">
+      <div class="deck-stage-head" style="display:flex; align-items:baseline; justify-content:space-between; gap:1rem; flex-wrap:wrap; margin-bottom:.7rem;">
+        <h2 style="font-size:1.25rem; margin:0; letter-spacing:-.01em;">Findings</h2>
+        <a class="deck-fs" id="deckFullscreen" href="findings.html" target="_blank" rel="noopener"
+          style="font-family:var(--font-mono); font-size:.78rem; text-decoration:none; color:var(--jac-400); white-space:nowrap;">Open fullscreen ↗</a>
+      </div>
+      <div class="embed-frame">
+        <iframe id="deckIframe" src="findings.html" title="Mortgage Vintage Analysis findings" loading="lazy" allowfullscreen></iframe>
+      </div>
+      <p class="embed-note">
+        Arrow keys move between slides. Press <strong>F</strong> for fullscreen, or use
+        <strong>Open fullscreen</strong> to open the deck in a new tab at the current slide.
+      </p>
+    </div>
+  </section>
+
   <!-- WRITE-UP -->
   <section class="section" style="padding-top:1rem;">
     <div class="wrap">
@@ -86,6 +106,21 @@
     <div class="footer-bottom">© <span id="year"></span> Evan Reynolds · Hand-built with HTML &amp; CSS · GitHub Pages</div>
   </footer>
 
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    // Open fullscreen at the slide the embedded deck is currently on (same origin, so
+    // reveal.js is readable). Falls back to the plain link if it can't be read.
+    document.getElementById("deckFullscreen").addEventListener("click", (e) => {
+      try {
+        const R = document.getElementById("deckIframe").contentWindow.Reveal;
+        if (R && typeof R.getIndices === "function") {
+          const idx = R.getIndices();
+          e.preventDefault();
+          window.open("findings.html#/" + idx.h + (idx.v ? "/" + idx.v : ""), "_blank", "noopener");
+        }
+      } catch (err) { /* local file:// restrictions: the plain link opens the first slide */ }
+    });
+  </script>
 </body>
 </html>
