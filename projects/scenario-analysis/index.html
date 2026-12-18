@@ -26,18 +26,16 @@
 
   <!-- =====================================================================
        SA Mortgage Scenario Analysis: page scaffold, ready for content.
-       Not linked from projects.html or index.html yet: the panel and row are
-       there as HTML comments. When the project is finished:
+       Linked from projects.html and index.html. Still to add:
          1. Render the deck self-contained into this folder, e.g. findings.html
             (quarto render <deck>.qmd --to revealjs --embed-resources).
          2. Uncomment the DECK section below and point it at the file.
          3. Fill in the WRITE-UP section (results, data, limitations).
-         4. Uncomment the panel in projects.html and the row in index.html.
        ===================================================================== -->
 
   <!-- PROJECT HEADER -->
   <section class="proj-header">
-    <div class="wrap">
+    <div class="wrap-wide">
       <p class="crumb"><a href="../../projects.html">← Projects</a> / SA Mortgage Scenario Analysis</p>
       <span class="tag tag-quarto">Stress testing · Python</span>
       <h1>SA Mortgage Scenario Analysis</h1>
@@ -46,6 +44,7 @@
         how rate rises, house price falls and unemployment flow through to default, loss and capital.
       </p>
       <div class="proj-actions">
+        <a class="btn btn-gold" href="https://synthetic-sa-mortage-scenario-analysis-dnaefhyvxuedgckyidrwma.streamlit.app" target="_blank" rel="noopener">View Live Application ↗</a>
         <a class="btn btn-primary" href="https://github.com/smallchuch/synthetic-sa-mortage-scenario-analysis" target="_blank" rel="noopener">Repository ↗</a>
       </div>
     </div>
@@ -66,7 +65,7 @@
 
   <!-- WRITE-UP (add results, data and limitations here once the project is finished)
   <section class="section" style="padding-top:1rem;">
-    <div class="wrap">
+    <div class="wrap-wide">
       <div class="prose">
         <h2>The question</h2>
         <p></p>
